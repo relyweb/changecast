@@ -1,0 +1,13 @@
+name = "changecast"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "changecast"
+database_id = "REPLACE_WITH_ID_FROM_wrangler_d1_create"
+
+[vars]
+UPGRADE_URL = "https://polar.sh/relyweb"   # your Polar checkout link
+HOME_URL = "https://changecast.relyweb.com"
+# secrets: wrangler secret put WEBHOOK_SECRET   (optional: RESEND_KEY, FROM_EMAIL)

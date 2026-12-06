@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS projects (id TEXT PRIMARY KEY, key TEXT, email TEXT, name TEXT, plan TEXT DEFAULT 'free', created INTEGER);
+CREATE TABLE IF NOT EXISTS entries (id INTEGER PRIMARY KEY AUTOINCREMENT, project TEXT, title TEXT, body TEXT, tag TEXT, created INTEGER);
